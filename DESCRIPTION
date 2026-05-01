@@ -1,0 +1,22 @@
+Package: linux.utils
+Title: Utility Functions for SysMon Posit Server Workflows
+Version: 0.0.0.9001
+Authors@R: 
+    person("Zac", "Driscoll", , "zdriscoll@mmsd.com", role = c("aut", "cre"))
+Description: Provides utility functions to support automated workflows on the 
+    SysMon Posit Server, including Microsoft Graph authentication, email 
+    delivery with attachments, and environment-based credential management. 
+    Designed for use in shared server environments, this package standardizes 
+    common operational tasks such as cron-executed reporting, secure secret 
+    handling via environment files, and integration with Microsoft 365 services.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    AzureGraph,
+    mime,
+    base64enc
+Suggests:
+    knitr,
+    rmarkdown
